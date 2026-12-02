@@ -1,43 +1,112 @@
-# Mark Grintšin Portfolio
+# Mark Grintšin | IT Portfolio
 
-Personal portfolio for an IT Systems Junior Specialist student at Rakvere Ametikool. The main page presents practical projects and a three-month Erasmus+ internship goal in Spain.
+A personal, bilingual portfolio presenting my IT studies, practical projects and technical skills.
 
-Live site: https://mark123601.github.io/Portfoolio/
+**Live portfolio:** https://mark123601.github.io/Portfoolio/
 
-Last updated: 10 October 2026
+**GitHub:** https://github.com/mark123601
 
-## Main page
+Last updated: 2 December 2026
 
-- English and Estonian content with a language switch and a saved language preference.
-- A dedicated About me section with practical experience, learning goals and placement availability.
-- PC repair, a Minecraft server project with a friend, and PowerShell school coursework.
-- Skills described through practical experience rather than percentage scores.
-- Education, contact links and downloadable English CV files in PDF and Word formats.
-- One shared top navigation across all pages, including Home, About me, Projects, Skills, Education, Documents, IT links and Contact.
-- Responsive navigation, keyboard focus styles and expandable project descriptions.
-- Matching forest green and cream styling across the main page, education, documents and all 18 existing IT resource links.
+## About
 
-All four pages are static HTML and share `portfolio.css` and `portfolio.js`. They use system fonts; no installation, third-party runtime or build step is needed. All asset links are relative so it works at the GitHub Pages project path `/Portfoolio/`.
+I am an IT Systems Junior Specialist student at **Rakvere Ametikool** (study group IT25). I am interested in computer hardware, networking, Linux and Windows administration, virtualisation and server services.
 
-## Documents and existing pages
+The portfolio focuses on practical work completed through school assignments and personal projects. It is intended to give a clear picture of what I have configured, tested and learned.
 
-- `assets/CV_Mark_Grintsin_EN.pdf` and `assets/CV_Mark_Grintsin_EN.docx` are the current CV downloads.
-- `dokumendid/cv_Mark_IT25.pdf` contains the same updated PDF to preserve existing CV links.
-- `documents.html`, `education.html` and `koodilehekulg.html` remain available, together with the existing school documents.
-- All supplementary pages now share the main page design and language preference. Documents open directly as PDFs; the current CV also downloads as Word.
-- The earlier React components and Tailwind files are retained as legacy source but are not loaded by the active pages.
+## Website features
 
-## Editing
+- Estonian and English language switch. The selected language is saved in the browser.
+- Dark and light themes.
+- Responsive layout and mobile navigation.
+- Project filters for servers, networking, hardware, automation and game servers.
+- Project detail windows with descriptions, work completed, technologies and status.
+- Interactive network diagram with selectable TrueNAS, Zabbix, Samba AD DC and client nodes.
+- CV PDF preview and a separate link to the Trinidad Wiseman motivation letter.
+- Contact form that prepares an email in the visitor's default email application.
+- Keyboard focus styles and a skip-to-content link.
 
-1. Edit the visible default English text in the appropriate HTML page and both English and Estonian dictionaries in `portfolio.js` together.
-2. Edit `portfolio.css` to update the shared design across all pages.
-3. Keep claims, project contributions and skill descriptions accurate.
-4. Replace both CV downloads when contact details or availability change. Also replace `dokumendid/cv_Mark_IT25.pdf` with the updated PDF.
-5. Keep the existing Google site verification meta tag and canonical GitHub Pages URL.
-6. Check language switching, mobile navigation, project expansion, local links and CV downloads before publishing.
+The contact form does not submit data to a server. It opens an email draft using the visitor's configured email application.
 
-For a local preview, run `python3 -m http.server 8000` in the repository and open `http://localhost:8000/`.
+## Projects
 
-## Publishing
+| Project | Summary | Status |
+| --- | --- | --- |
+| **TrueNAS** | Set up a TrueNAS SCALE virtual machine in Hyper-V, storage and an SMB share, including user and group permissions. | Completed |
+| **Zabbix** | Installed Zabbix 7.0 on Ubuntu with MySQL and Apache2, then connected a Windows 11 client through SNMP. | Completed |
+| **Samba AD DC** | Configured a Samba Active Directory domain controller, DHCP, DNS and file sharing. Connected virtual machines in one private network and integrated the environment with Zabbix monitoring. | Completed; documentation being refined |
+| **PC hardware diagnostics** | Troubleshot a desktop PC and identified a faulty RAM module. Also have experience assembling, disassembling and maintaining computers. | Practical experience |
+| **PowerShell** | Practised scripting basics and Windows administration tasks, including files, permissions, processes, backups and services. | School coursework |
+| **Minecraft server** | Helped configure a modded Minecraft server remotely with a friend. | Basic setup completed |
+| **Counter-Strike 1.6 server** | Working on an Ubuntu Server-based game server with AMX Mod X and Warcraft plugins. | In progress |
 
-Merge the reviewed changes into the branch configured for GitHub Pages. The update keeps the existing static file layout and does not change the site's GitHub Pages configuration.
+The Counter-Strike 1.6 project is intentionally shown without an image while work and documentation are unfinished.
+
+## Technical focus
+
+- **Operating systems:** Windows 10/11, Fedora and Ubuntu.
+- **Virtualisation and servers:** Hyper-V, virtual machines and TrueNAS.
+- **Networking:** IP addressing, DHCP, DNS, LAN and Cisco Packet Tracer.
+- **Directory and monitoring services:** Samba AD DC, SMB, Zabbix and SNMP.
+- **Scripting:** PowerShell and Bash.
+- **Hardware:** PC assembly, maintenance, troubleshooting and diagnostics.
+- **Programming:** introductory C and Python knowledge.
+
+Skill levels shown in the portfolio are based on my current self-assessment and practical experience.
+
+## Additional learning
+
+I am registered for the course **“Tehnoloogia tarbijast loojaks”** (course code **LTAT.TK.011**), taking place from **25 January to 11 April 2027**.
+
+## Documents
+
+The portfolio's Documents section includes:
+
+- [CV – Mark Grintšin (PDF)](documents/CV_Mark_Grintsin_Trinidad_Wiseman.pdf)
+- [Motivation letter for Trinidad Wiseman (PDF)](documents/Motivatsioonikiri_Trinidad_Wiseman.pdf)
+
+The application documents are prepared for an enterprise internship opportunity at Trinidad Wiseman, with a preference for the Rakvere office.
+
+Separate Word documentation has been prepared for the TrueNAS and Zabbix projects. Samba documentation is still being refined.
+
+## Repository structure
+
+```text
+Portfoolio/
+├── index.html
+├── portfolio.css
+├── portfolio.js
+├── documents.html
+└── documents/
+    ├── CV_Mark_Grintsin_Trinidad_Wiseman.pdf
+    └── Motivatsioonikiri_Trinidad_Wiseman.pdf
+```
+
+- `index.html` contains the portfolio sections and page structure.
+- `portfolio.css` contains the shared layout, responsive rules and colour themes.
+- `portfolio.js` contains language text, project details and interactive behaviour.
+- `documents/` stores the current application PDFs.
+- `documents.html` redirects visitors to the Documents section on the main page.
+
+The site uses plain HTML, CSS and JavaScript. No build step or external JavaScript framework is required.
+
+## Run locally
+
+From the repository directory, run:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000/ in a browser.
+
+## Editing and publishing
+
+1. Update both Estonian and English text in `portfolio.js` when changing translated content.
+2. Update project descriptions, technologies and statuses in the project details in `portfolio.js`.
+3. Keep the HTML structure in `index.html` and styling in `portfolio.css` in sync with any new features.
+4. Keep document links relative so they continue to work under the GitHub Pages project path.
+5. Check language switching, themes, mobile navigation, project filters, detail windows, the network diagram, PDF links and the contact form before publishing.
+6. Publish reviewed changes to the branch configured for GitHub Pages.
+
+All project descriptions should reflect work that has actually been completed. Projects still under development are labelled accordingly.
