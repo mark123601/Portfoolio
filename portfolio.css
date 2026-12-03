@@ -63,3 +63,5 @@
 .resource-card-featured{border-color:color-mix(in srgb,var(--blue) 45%,var(--line));background:linear-gradient(145deg,var(--panel),var(--blue-soft))}
 @media(max-width:850px){.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.learning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.education-grid,.resource-grid,.learning-grid{grid-template-columns:1fr}.education-card{padding:19px}.subpage-hero{padding-top:40px}.subpage-hero h1{font-size:40px}.subpage-intro{font-size:14px}}
+
+.dialog-document-link{margin-top:16px;align-self:flex-start}.dialog-document-link[hidden]{display:none}
