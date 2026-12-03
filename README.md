@@ -34,7 +34,7 @@ The contact form does not submit data to a server. It opens an email draft using
 | --- | --- | --- |
 | **TrueNAS** | Set up a TrueNAS SCALE virtual machine in Hyper-V, storage and an SMB share, including user and group permissions. | Completed |
 | **Zabbix** | Installed Zabbix 7.0 on Ubuntu with MySQL and Apache2, then connected a Windows 11 client through SNMP. | Completed |
-| **Samba AD DC** | Configured a Samba Active Directory domain controller, DHCP, DNS and file sharing. Connected virtual machines in one private network and integrated the environment with Zabbix monitoring. | Completed; documentation being refined |
+| **Samba AD DC** | Configured a Samba Active Directory domain controller, DHCP, DNS and file sharing. Connected virtual machines in one private network and integrated the environment with Zabbix monitoring. | Completed; online documentation available |
 | **PC hardware diagnostics** | Troubleshot a desktop PC and identified a faulty RAM module. Also have experience assembling, disassembling and maintaining computers. | Practical experience |
 | **PowerShell** | Practised scripting basics and Windows administration tasks, including files, permissions, processes, backups and services. | School coursework |
 | **Minecraft server** | Helped configure a modded Minecraft server remotely with a friend. | Basic setup completed |
@@ -67,7 +67,7 @@ The portfolio's Documents section includes:
 
 The application documents are prepared for an enterprise internship opportunity at Trinidad Wiseman, with a preference for the Rakvere office.
 
-Separate Word documentation has been prepared for the TrueNAS and Zabbix projects. Samba documentation is still being refined.
+Online project documentation pages are available for TrueNAS, Zabbix and Samba AD DC. They are concise web versions based on the original school documents and selected screenshots, not exact copies of the original Word files.
 
 ## Repository structure
 
@@ -76,10 +76,19 @@ Portfoolio/
 ├── index.html
 ├── portfolio.css
 ├── portfolio.js
+├── education.html
+├── koodilehekulg.html
 ├── documents.html
-└── documents/
-    ├── CV_Mark_Grintsin_Trinidad_Wiseman.pdf
-    └── Motivatsioonikiri_Trinidad_Wiseman.pdf
+├── documents/
+│   ├── truenas.html
+│   ├── zabbix.html
+│   ├── samba-ad-dc.html
+│   ├── CV_Mark_Grintsin_Trinidad_Wiseman.pdf
+│   └── Motivatsioonikiri_Trinidad_Wiseman.pdf
+└── assets/projects/
+    ├── truenas.webp
+    ├── zabbix.webp
+    └── samba-ad-dc.jpg
 ```
 
 - `index.html` contains the portfolio sections and page structure.
@@ -116,7 +125,7 @@ All project descriptions should reflect work that has actually been completed. P
 
 - **Education** (`education.html`): study history, the Rakvere Reaalkool school entry and additional learning.
 - **IT links** (`koodilehekulg.html`): the original curated links for Windows setup, Linux, virtualisation, IT terminology, IT news and online courses.
-- **Project thumbnails** (`assets/projects/project-thumbnails.svg`): six project illustrations for TrueNAS, Zabbix, Samba AD DC, hardware, PowerShell and Minecraft. Counter-Strike 1.6 intentionally remains without an image.
+- **Real project screenshots** are used for TrueNAS, Zabbix and Samba AD DC. Hardware, PowerShell and Minecraft remain without images until matching original screenshots are available. Counter-Strike 1.6 intentionally remains without an image.
 
 
 ## Project documentation
