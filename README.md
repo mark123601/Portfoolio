@@ -117,3 +117,14 @@ All project descriptions should reflect work that has actually been completed. P
 - **Education** (`education.html`): study history, the Rakvere Reaalkool school entry and additional learning.
 - **IT links** (`koodilehekulg.html`): the original curated links for Windows setup, Linux, virtualisation, IT terminology, IT news and online courses.
 - **Project thumbnails** (`assets/projects/project-thumbnails.svg`): six project illustrations for TrueNAS, Zabbix, Samba AD DC, hardware, PowerShell and Minecraft. Counter-Strike 1.6 intentionally remains without an image.
+
+
+## Project documentation
+
+Three online documentation pages have been added from my original school work:
+
+- [TrueNAS setup and SMB sharing](documents/truenas.html)
+- [Zabbix installation and SNMP monitoring](documents/zabbix.html)
+- [Samba AD DC, domain and file sharing](documents/samba-ad-dc.html)
+
+The project card images are real screenshots selected from the corresponding Word documentation. No generated project images are used. Hardware, PowerShell and Minecraft cards are currently left without images until matching original screenshots are available. Counter-Strike 1.6 remains without an image as requested.
