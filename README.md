@@ -6,7 +6,7 @@ A personal, bilingual portfolio presenting my IT studies, practical projects and
 
 **GitHub:** https://github.com/mark123601
 
-Last updated: 2 December 2026
+Last updated: 3 December 2026
 
 ## About
 
@@ -110,3 +110,10 @@ Then open http://localhost:8000/ in a browser.
 6. Publish reviewed changes to the branch configured for GitHub Pages.
 
 All project descriptions should reflect work that has actually been completed. Projects still under development are labelled accordingly.
+
+
+## Additional pages
+
+- **Education** (`education.html`): study history, the Rakvere Reaalkool school entry and additional learning.
+- **IT links** (`koodilehekulg.html`): the original curated links for Windows setup, Linux, virtualisation, IT terminology, IT news and online courses.
+- **Project thumbnails** (`assets/projects/project-thumbnails.svg`): six project illustrations for TrueNAS, Zabbix, Samba AD DC, hardware, PowerShell and Minecraft. Counter-Strike 1.6 intentionally remains without an image.
