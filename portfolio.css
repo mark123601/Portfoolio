@@ -118,3 +118,8 @@
 .dialog-image-link{display:block;width:100%;text-align:center;cursor:zoom-in}
 .dialog-image-wrap img{display:block;width:100%;height:auto;max-height:42vh;min-height:120px;object-fit:contain;object-position:center;background:var(--bg-soft)}
 @media(max-width:600px){.dialog-image-wrap{margin-bottom:16px}.dialog-image-wrap img{max-height:34vh;min-height:100px}}
+
+/* Preserve source pixel dimensions on large desktop screens */
+.dialog-image-wrap img{display:block;width:auto;max-width:100%;height:auto;max-height:42vh;object-fit:contain;object-position:center;background:var(--bg-soft)}
+.document-screenshot img{display:block;width:auto;max-width:100%;height:auto;max-height:520px;margin-inline:auto;object-fit:contain}
+@media(max-width:600px){.dialog-image-wrap img{max-height:34vh;max-width:100%}.document-screenshot img{max-height:520px;max-width:100%}}
