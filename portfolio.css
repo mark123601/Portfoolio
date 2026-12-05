@@ -139,3 +139,7 @@
   .project-document-page{max-width:100%}
   .document-screenshot img{width:100%;max-height:64vh}
 }
+
+/* Show screenshots at their native pixel size when possible */
+.dialog-image-wrap img{width:auto;max-width:100%;height:auto;max-height:72vh}
+.document-screenshot img{width:auto;max-width:100%;height:auto;max-height:72vh}
