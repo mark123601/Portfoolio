@@ -110,3 +110,11 @@
   .hero.section{padding-top:48px;padding-bottom:34px;gap:28px}
   #projects.section{padding-top:34px}
 }
+
+
+/* High-resolution screenshots in project detail dialogs */
+.dialog-image-wrap{margin:0 0 20px;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:var(--bg-soft);display:flex;align-items:center;justify-content:center}
+.dialog-image-wrap[hidden]{display:none}
+.dialog-image-link{display:block;width:100%;text-align:center;cursor:zoom-in}
+.dialog-image-wrap img{display:block;width:100%;height:auto;max-height:42vh;min-height:120px;object-fit:contain;object-position:center;background:var(--bg-soft)}
+@media(max-width:600px){.dialog-image-wrap{margin-bottom:16px}.dialog-image-wrap img{max-height:34vh;min-height:100px}}
