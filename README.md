@@ -6,7 +6,7 @@ A personal, bilingual portfolio presenting my IT studies, practical projects and
 
 **GitHub:** https://github.com/mark123601
 
-Last updated: 3 December 2026
+Last updated: 5 December 2026
 
 ## About
 
