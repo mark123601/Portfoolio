@@ -85,16 +85,22 @@ Portfoolio/
 │   ├── samba-ad-dc.html
 │   ├── CV_Mark_Grintsin_Trinidad_Wiseman.pdf
 │   └── Motivatsioonikiri_Trinidad_Wiseman.pdf
-└── assets/projects/
-    ├── truenas.webp
-    ├── zabbix.webp
-    └── samba-ad-dc.jpg
+└── assets/
+    └── projects/
+        ├── truenas.webp
+        ├── zabbix.webp
+        ├── samba-ad-dc.jpg
+        └── project-details/
+            ├── truenas-detail.webp
+            ├── zabbix-detail.webp
+            └── samba-detail.webp
 ```
 
 - `index.html` contains the portfolio sections and page structure.
 - `portfolio.css` contains the shared layout, responsive rules and colour themes.
 - `portfolio.js` contains language text, project details and interactive behaviour.
-- `documents/` stores the current application PDFs.
+- `documents/` stores the current application PDFs and project documentation pages.
+- `assets/projects/` contains lightweight homepage thumbnails. `assets/projects/project-details/` stores full-resolution screenshots for project detail views.
 - `documents.html` redirects visitors to the Documents section on the main page.
 
 The site uses plain HTML, CSS and JavaScript. No build step or external JavaScript framework is required.
