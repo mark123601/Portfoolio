@@ -99,3 +99,14 @@
 @media(max-width:980px){.skill-scale-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.skill-detail-grid{grid-template-columns:1fr}}
 @media(max-width:520px){.skill-scale-grid,.language-skill-grid{grid-template-columns:1fr}.skill-detail-card{padding:16px}.skill-detail-list li{align-items:flex-start}.detail-level{margin-top:1px}}
+
+
+/* Keep the projects section visible sooner on the homepage */
+@media(min-width:781px){
+  .hero.section{min-height:unset;padding-top:60px;padding-bottom:36px}
+  #projects.section{padding-top:32px}
+}
+@media(max-width:780px){
+  .hero.section{padding-top:48px;padding-bottom:34px;gap:28px}
+  #projects.section{padding-top:34px}
+}
