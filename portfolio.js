@@ -47,9 +47,9 @@ let initialTheme='dark';try{initialTheme=localStorage.getItem('portfolio-theme')
 const menu=$('#main-nav'),menuToggle=$('#menu-toggle');function closeMenu(){menu?.classList.remove('open');menuToggle?.setAttribute('aria-expanded','false')}menuToggle?.addEventListener('click',()=>{const open=menuToggle.getAttribute('aria-expanded')!=='true';menu?.classList.toggle('open',open);menuToggle.setAttribute('aria-expanded',String(open))});$$('.main-nav a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 const projectCards=$$('.project-card'),filterButtons=$$('.filter-button');filterButtons.forEach(btn=>btn.addEventListener('click',()=>{const filter=btn.dataset.filter;filterButtons.forEach(b=>{const active=b===btn;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});let shown=0;projectCards.forEach(card=>{const visible=filter==='all'||card.dataset.category.split(' ').includes(filter);card.hidden=!visible;if(visible)shown++});$('#filter-empty').hidden=shown>0}));
 const projectDialog=$('#project-dialog');const projectImages={
-  truenas:{src:'assets/projects/truenas.webp',alt:'TrueNAS-i veebiliidese ekraanipilt'},
-  zabbix:{src:'assets/projects/zabbix.webp',alt:'Zabbixi dashboardi ekraanipilt'},
-  samba:{src:'assets/projects/samba-ad-dc.jpg',alt:'Windowsi domeeniliitumise ekraanipilt'}
+  truenas:{src:'assets/project-details/truenas-detail.webp',alt:'TrueNAS-i originaalne täisresolutsiooniga ekraanipilt'},
+  zabbix:{src:'assets/project-details/zabbix-detail.webp',alt:'Zabbixi originaalne täisresolutsiooniga dashboardi ekraanipilt'},
+  samba:{src:'assets/project-details/samba-detail.webp',alt:'Samba AD DC töö originaalne ekraanipilt'}
 };
 function openProject(id){
   const p=text[language].projectDetails[id];
