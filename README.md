@@ -22,7 +22,7 @@ The portfolio focuses on practical work completed through school assignments and
 - Project filters for servers, networking, hardware, automation and game servers.
 - Project detail windows with descriptions, work completed, technologies and status.
 - Interactive network diagram with selectable TrueNAS, Zabbix, Samba AD DC and client nodes.
-- CV PDF preview and a separate link to the Trinidad Wiseman motivation letter.
+- Estonian and English CV downloads in PDF and Word formats, with an in-page PDF preview for both CVs and the motivation letter.
 - Contact form that prepares an email in the visitor's default email application.
 - Keyboard focus styles and a skip-to-content link.
 
@@ -51,9 +51,8 @@ The Counter-Strike 1.6 project is intentionally shown without an image while wor
 - **Scripting:** PowerShell and Bash (intermediate self-assessed level).
 - **Hardware:** PC assembly, maintenance, troubleshooting and diagnostics.
 - **Programming:** C and Python (beginner level).
-- **Web technologies:** HTML, CSS and JavaScript (beginner level); PHP (basic familiarity only; little practical experience).
-- **Version control:** Git and GitHub (basic familiarity; I know the purpose of pushing commits to GitHub).
-- **JavaScript:** Not currently a skill I claim.
+- **Web technologies:** HTML, CSS and JavaScript (beginner level; limited practical experience); PHP (very limited practical experience).
+- **Version control:** Git and GitHub (basic knowledge; familiar with pushing commits to GitHub).
 
 Skill levels shown in the portfolio are based on my current self-assessment and practical experience.
 
@@ -63,9 +62,12 @@ I am registered for the course **“Tehnoloogia tarbijast loojaks”** (course c
 
 ## Documents
 
-The portfolio's Documents section includes:
+The portfolio's Documents section includes current Estonian and English CV versions in PDF and Word formats, plus PDF previews for both CVs and the motivation letter:
 
-- [CV – Mark Grintšin (PDF)](documents/CV_Mark_Grintsin_Trinidad_Wiseman.pdf)
+- [CV – Estonian (PDF)](documents/CV_Mark_Grintsin_Trinidad_Wiseman.pdf)
+- [CV – Estonian (Word)](documents/CV_Mark_Grintsin_Trinidad_Wiseman.docx)
+- [CV – English (PDF)](documents/CV_Mark_Grintsin_Trinidad_Wiseman_EN.pdf)
+- [CV – English (Word)](documents/CV_Mark_Grintsin_Trinidad_Wiseman_EN.docx)
 - [Motivation letter for Trinidad Wiseman (PDF)](documents/Motivatsioonikiri_Trinidad_Wiseman.pdf)
 
 The application documents are prepared for an enterprise internship opportunity at Trinidad Wiseman, with a preference for the Rakvere office.
@@ -87,6 +89,9 @@ Portfoolio/
 │   ├── zabbix.html
 │   ├── samba-ad-dc.html
 │   ├── CV_Mark_Grintsin_Trinidad_Wiseman.pdf
+│   ├── CV_Mark_Grintsin_Trinidad_Wiseman.docx
+│   ├── CV_Mark_Grintsin_Trinidad_Wiseman_EN.pdf
+│   ├── CV_Mark_Grintsin_Trinidad_Wiseman_EN.docx
 │   └── Motivatsioonikiri_Trinidad_Wiseman.pdf
 └── assets/
     └── projects/
@@ -102,7 +107,7 @@ Portfoolio/
 - `index.html` contains the portfolio sections and page structure.
 - `portfolio.css` contains the shared layout, responsive rules and colour themes.
 - `portfolio.js` contains language text, project details and interactive behaviour.
-- `documents/` stores the current application PDFs and project documentation pages.
+- `documents/` stores the current Estonian and English CV files (PDF and Word), the motivation letter PDF, and project documentation pages.
 - `assets/projects/` contains lightweight homepage thumbnails. `assets/projects/project-details/` stores full-resolution screenshots for project detail views.
 - `documents.html` redirects visitors to the Documents section on the main page.
 
