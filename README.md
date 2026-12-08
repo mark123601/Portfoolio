@@ -6,7 +6,7 @@ A personal, bilingual portfolio presenting my IT studies, practical projects and
 
 **GitHub:** https://github.com/mark123601
 
-Last updated: 5 December 2026
+Last updated: 8 December 2026
 
 ## About
 
@@ -48,9 +48,9 @@ The Counter-Strike 1.6 project is intentionally shown without an image while wor
 - **Virtualisation and servers:** Hyper-V, virtual machines and TrueNAS.
 - **Networking:** IP addressing, DHCP, DNS, LAN and Cisco Packet Tracer.
 - **Directory and monitoring services:** Samba AD DC, SMB, Zabbix and SNMP.
-- **Scripting:** PowerShell and Bash.
+- **Scripting:** PowerShell and Bash (intermediate self-assessed level).
 - **Hardware:** PC assembly, maintenance, troubleshooting and diagnostics.
-- **Programming:** introductory C and Python knowledge.
+- **Programming:** C and Python (beginner level). JavaScript is not currently a skill I claim.
 
 Skill levels shown in the portfolio are based on my current self-assessment and practical experience.
 
