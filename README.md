@@ -50,7 +50,9 @@ The Counter-Strike 1.6 project is intentionally shown without an image while wor
 - **Directory and monitoring services:** Samba AD DC, SMB, Zabbix and SNMP.
 - **Scripting:** PowerShell and Bash (intermediate self-assessed level).
 - **Hardware:** PC assembly, maintenance, troubleshooting and diagnostics.
-- **Programming:** C and Python (beginner level). JavaScript is not currently a skill I claim.
+- **Programming:** C and Python (beginner level).
+- **Web technologies:** HTML (beginner; basic document structure and simple files), PHP (basic familiarity only; little practical experience).
+- **JavaScript:** Not currently a skill I claim.
 
 Skill levels shown in the portfolio are based on my current self-assessment and practical experience.
 
