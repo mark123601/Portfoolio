@@ -51,7 +51,8 @@ The Counter-Strike 1.6 project is intentionally shown without an image while wor
 - **Scripting:** PowerShell and Bash (intermediate self-assessed level).
 - **Hardware:** PC assembly, maintenance, troubleshooting and diagnostics.
 - **Programming:** C and Python (beginner level).
-- **Web technologies:** HTML (beginner; basic document structure and simple files), PHP (basic familiarity only; little practical experience).
+- **Web technologies:** HTML, CSS and JavaScript (beginner level); PHP (basic familiarity only; little practical experience).
+- **Version control:** Git and GitHub (basic familiarity; I know the purpose of pushing commits to GitHub).
 - **JavaScript:** Not currently a skill I claim.
 
 Skill levels shown in the portfolio are based on my current self-assessment and practical experience.
